@@ -24,6 +24,6 @@ Clean-machine deployment; code signing; arbitrary protected processes or games; 
 
 ## Local cleanup backup
 
-Development source and its byte-verified fresh clone are stored in the private development repository. Original local builds, intermediates, test captures, app settings, and project-specific crash reports are preserved in a separate private release asset with a per-file SHA-256 manifest. No chats or chat exports are included in the published backup.
+Development source and its byte-verified fresh clone are stored in the private development repository. Original local builds, intermediates, test captures, and app settings are preserved in a separate private release asset with a per-file SHA-256 manifest. Windows-managed crash report directories were found, but their contents were inaccessible without elevation; these are not claimed backed up or deleted. No chats or chat exports are included in the published backup.
 
 App settings referenced a Discord capture whose OneDrive directory enumerated empty during this task. Missing capture contents could not be backed up and are not claimed to have been preserved.
